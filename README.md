@@ -4,13 +4,13 @@ Dark Web sitelerini Tor ağı üzerinden tarayan otomasyon aracı.
 
 ## Özellikler
 
-- ✅ YAML formatında hedef listesi desteği
-- ✅ Tor SOCKS5 proxy üzerinden anonim bağlantı
-- ✅ Otomatik IP doğrulama (Tor exit node kontrolü)
-- ✅ Hata toleransı (dead linkler programı durdurmaz)
-- ✅ HTML içerik kaydetme
-- ✅ **Screenshot (Ekran Görüntüsü) desteği** 📷
-- ✅ JSON ve log raporlama
+-  YAML formatında hedef listesi desteği
+-  Tor SOCKS5 proxy üzerinden anonim bağlantı
+-  Otomatik IP doğrulama (Tor exit node kontrolü)
+-  Hata toleransı (dead linkler programı durdurmaz)
+-  HTML içerik kaydetme
+-  **Screenshot (Ekran Görüntüsü) desteği** 
+-  JSON ve log raporlama
 
 ## Gereksinimler
 
@@ -99,25 +99,3 @@ targets:
 └─────────────────────────────────┘
 ```
 
-## Proje Yapısı
-
-```
-dark web 2/
-├── main.go              # Ana giriş noktası
-├── go.mod               # Go modül tanımı
-├── targets.yaml         # Hedef listesi
-├── config/
-│   └── config.go        # Yapılandırma sabitleri
-├── handlers/
-│   ├── input.go         # YAML dosya okuma
-│   ├── proxy.go         # Tor SOCKS5 proxy
-│   ├── scraper.go       # İstek ve hata yönetimi
-│   └── output.go        # Veri kayıt
-├── output/              # HTML çıktıları
-└── logs/                # Log dosyaları
-```
-
-## Güvenlik Notları
-
-⚠️ Bu araç sadece yasal ve etik amaçlar için kullanılmalıdır.
-⚠️ Tor ağı anonimlik sağlasa da %100 güvenlik garantisi vermez.
