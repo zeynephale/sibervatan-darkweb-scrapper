@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Erreur 50X – French Pool</title>
+    <style>
+        body {
+            background:#111;
+            color:#eee;
+            font-family:sans-serif;
+            text-align:center;
+            padding:40px 10px;
+        }
+        .box {
+            max-width:600px;
+            margin:0 auto;
+            background:#1c1c1c;
+            border:1px solid #333;
+            border-radius:10px;
+            padding:25px;
+        }
+        .button a {
+            display:inline-block;
+            margin-top:14px;
+            padding:8px 18px;
+            border-radius:4px;
+            border:1px solid #555;
+            background:#333;
+            color:#eee;
+            cursor:pointer;
+            text-decoration:none;
+        }
+        .button a:hover {
+            background:#444;
+        }
+        .spinner {
+            width:32px;
+            height:32px;
+            border-radius:50%;
+            border:3px solid #444;
+            border-top-color:#9cf;
+            margin:10px auto 0;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        .onion {
+            font-weight:bold;
+            color:#8cf;
+        }
+        .logs {
+            text-align:left;
+            background:#111;
+            border-radius:6px;
+            padding:10px 12px;
+            margin-top:12px;
+            font-family:monospace;
+            font-size:0.85rem;
+            max-height:220px;
+            overflow:auto;
+        }
+        .note {
+            font-size:0.8rem;
+            color:#bbb;
+            margin-top:10px;
+        }
+    </style>
+</head>
+<body>
+<div class="box">
+    <div class="emoji">🔥</div>
+    <h1>Erreur 50X</h1>
+    <p>
+        Le site fonctionne très bien.<br>
+        <strong>C’est juste le serveur qui a décidé de faire une pause syndicale.</strong>
+    </p>
+
+    <div class="logs">
+<pre>
+[ERR]  TorException: HiddenServicePanic(50X)
+       Causes possibles :
+         - trop de requêtes simultanées
+         - paranoïa défensive activée
+         - utilisateur trop curieux
+         - ou juste un bug, soyons honnêtes.
+		 
+Adresses officielles :
+- <span class="onion">frenchpoolhdakynrvuhndrdlh5lxqp5prvh457mv26ebcdnbgqyhgyd.onion</span>
+- <span class="onion">jkie5viyrmymttownlksylz5vipyxxvs6qgy2yybgbssoiuf7a7klpqd.onion</span>
+</pre>
+    </div>
+	<div class="spinner"></div>
+    <div class="button">
+        <a href="/">🔁 Réessayer</a>
+    </div>
+
+     <p class="note"><br>Si le problème persiste, changez de circuit… ou d’identité.
+    </p>
+</div>
+</body>
+</html>
+

@@ -1,0 +1,262 @@
+{
+  "timestamp": "2025-12-31T17:13:59.0736727+03:00",
+  "summary": {
+    "error": 2,
+    "offline": 0,
+    "success": 23,
+    "timeout": 0,
+    "total": 25
+  },
+  "results": [
+    {
+      "url": "https://check.torproject.org/api/ip",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "",
+      "content_size": 34,
+      "timestamp": "2025-12-31T17:06:06.175886+03:00",
+      "duration": 1739974100,
+      "output_file": "20251231_170607_check_torproject_org.html"
+    },
+    {
+      "url": "http://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "",
+      "content_size": 71896,
+      "timestamp": "2025-12-31T17:06:13.816693+03:00",
+      "duration": 2606960100,
+      "output_file": "20251231_170616_duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twags.html"
+    },
+    {
+      "url": "http://darknet3kskqpp2rbciqalzpi2j7me4indv55dzipair2zepo2l2kxid.onion/",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "⭐ DarkNetArmy - Forums ⭐",
+      "content_size": 373401,
+      "timestamp": "2025-12-31T17:06:28.4498466+03:00",
+      "duration": 2259174700,
+      "output_file": "20251231_170632_darknet3kskqpp2rbciqalzpi2j7me4indv55dzipair2zepo2.html"
+    },
+    {
+      "url": "http://cebulka7uxchnbpvmqapg5pfos4ngaxglsktzvha7a5rigndghvadeyd.onion/?",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "Cebulka - Polish .onion forum",
+      "content_size": 1486,
+      "timestamp": "2025-12-31T17:07:15.2558945+03:00",
+      "duration": 4391315900,
+      "output_file": "20251231_170719_cebulka7uxchnbpvmqapg5pfos4ngaxglsktzvha7a5rigndgh.html"
+    },
+    {
+      "url": "http://w4ljqtyjnxinknz4hszn4bsof7zhfy5z2h4srfss4vvkoikiwz36o3id.onion/",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "Shadow Forum",
+      "content_size": 50270,
+      "timestamp": "2025-12-31T17:07:28.5800149+03:00",
+      "duration": 3524312100,
+      "output_file": "20251231_170732_w4ljqtyjnxinknz4hszn4bsof7zhfy5z2h4srfss4vvkoikiwz.html"
+    },
+    {
+      "url": "http://bbzzzsvqcrqtki6umym6itiixfhni37ybtt7mkbjyxn2pgllzxf2qgyd.onion/",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "Breaking Bad Forum — DDoS Protection",
+      "content_size": 2324,
+      "timestamp": "2025-12-31T17:07:45.7463191+03:00",
+      "duration": 2663128900,
+      "output_file": "20251231_170748_bbzzzsvqcrqtki6umym6itiixfhni37ybtt7mkbjyxn2pgllzx.html"
+    },
+    {
+      "url": "http://dydaofm5uefuulnzb63uh6coodgbxlgndk4eosoopbekebttkdxshlyd.onion/index.php",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "Altenen",
+      "content_size": 2399,
+      "timestamp": "2025-12-31T17:07:56.0080139+03:00",
+      "duration": 5477565100,
+      "output_file": "20251231_170801_dydaofm5uefuulnzb63uh6coodgbxlgndk4eosoopbekebttkd.html"
+    },
+    {
+      "url": "https://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/",
+      "status": "ERROR",
+      "status_code": 0,
+      "title": "",
+      "content_size": 0,
+      "error": "Get \"https://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/\": tls: failed to verify certificate: x509: certificate signed by unknown authority",
+      "timestamp": "2025-12-31T17:08:12.689054+03:00",
+      "duration": 4171836900
+    },
+    {
+      "url": "http://santat7kpllt6iyvqbr7q4amdv6dzrh6paatvyrzl7ry3zm72zigf4ad.onion/",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "Access Queue",
+      "content_size": 4517,
+      "timestamp": "2025-12-31T17:08:17.3619277+03:00",
+      "duration": 2839581500,
+      "output_file": "20251231_170820_santat7kpllt6iyvqbr7q4amdv6dzrh6paatvyrzl7ry3zm72z.html"
+    },
+    {
+      "url": "http://ransomocmou6mnbquqz44ewosbkjk3o5qjsl3orawojexfook2j7esad.onion/news",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "",
+      "content_size": 18982,
+      "timestamp": "2025-12-31T17:08:27.7380009+03:00",
+      "duration": 2265137200,
+      "output_file": "20251231_170830_ransomocmou6mnbquqz44ewosbkjk3o5qjsl3orawojexfook2.html"
+    },
+    {
+      "url": "http://rnsm777cdsjrsdlbs4v5qoeppu3px6sb2igmh53jzrx7ipcrbjz5b2ad.onion/",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "RansomEXX v2",
+      "content_size": 14822,
+      "timestamp": "2025-12-31T17:08:38.0782861+03:00",
+      "duration": 1874167600,
+      "output_file": "20251231_170839_rnsm777cdsjrsdlbs4v5qoeppu3px6sb2igmh53jzrx7ipcrbj.html"
+    },
+    {
+      "url": "http://f3mryj3e2uw2zrv3zv6up6maqosgzn27frz7xodvpl7pkestoyigtkad.onion/#/",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "",
+      "content_size": 1205,
+      "timestamp": "2025-12-31T17:08:46.7976286+03:00",
+      "duration": 3171134600,
+      "output_file": "20251231_170849_f3mryj3e2uw2zrv3zv6up6maqosgzn27frz7xodvpl7pkestoy.html"
+    },
+    {
+      "url": "http://vw5vzi62xqhihghvonatid7imut2rkgiudl3xomj4jftlmanuwh4r2qd.onion/threadlist.php?PHPSESSID=86l4sk4a107gptb2kv2lmdarq4",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "$$ The Green Machine $$ - Error",
+      "content_size": 421,
+      "timestamp": "2025-12-31T17:09:05.5191719+03:00",
+      "duration": 2801484900,
+      "output_file": "20251231_170908_vw5vzi62xqhihghvonatid7imut2rkgiudl3xomj4jftlmanuw.html"
+    },
+    {
+      "url": "http://commudazrdyhbullltfdy222krfjhoqzizks5ejmocpft3ijtxq5khqd.onion/",
+      "status": "ERROR",
+      "status_code": 0,
+      "title": "",
+      "content_size": 0,
+      "error": "Get \"http://commudazrdyhbullltfdy222krfjhoqzizks5ejmocpft3ijtxq5khqd.onion/\": socks connect tcp 127.0.0.1:9150-\u003ecommudazrdyhbullltfdy222krfjhoqzizks5ejmocpft3ijtxq5khqd.onion:80: unknown error unknown code: 242",
+      "timestamp": "2025-12-31T17:09:18.0024578+03:00",
+      "duration": 12236895000
+    },
+    {
+      "url": "http://urey23jtg6z7xx3tiybmc4sgcim7dawiz2abl6crpup2lfobf7yb5wyd.onion/",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "Index of",
+      "content_size": 1837,
+      "timestamp": "2025-12-31T17:09:30.739869+03:00",
+      "duration": 2221372900,
+      "output_file": "20251231_170932_urey23jtg6z7xx3tiybmc4sgcim7dawiz2abl6crpup2lfobf7.html"
+    },
+    {
+      "url": "http://vsdp5gqwrunytxw4f6dbxznux66aaewlwyenw3rantba4lwyzbckgfid.onion/",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "CAPTCHA",
+      "content_size": 1541,
+      "timestamp": "2025-12-31T17:09:40.6189021+03:00",
+      "duration": 3680685000,
+      "output_file": "20251231_170944_vsdp5gqwrunytxw4f6dbxznux66aaewlwyenw3rantba4lwyzb.html"
+    },
+    {
+      "url": "http://dcarryhaih5oldidg3tbqwnde4lxljytnpvberrwgj2vlvunopd46dad.onion/",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "DATACARRY",
+      "content_size": 2810,
+      "timestamp": "2025-12-31T17:09:49.9871126+03:00",
+      "duration": 2005481000,
+      "output_file": "20251231_170951_dcarryhaih5oldidg3tbqwnde4lxljytnpvberrwgj2vlvunop.html"
+    },
+    {
+      "url": "http://vmjfieomxhnfjba57sd6jjws2ogvowjgxhhfglsikqvvrnrajbmpxqqd.onion/",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "Handala Hack Team \u0026#8211; Free Palestine",
+      "content_size": 89454,
+      "timestamp": "2025-12-31T17:10:10.3704819+03:00",
+      "duration": 2806881300,
+      "output_file": "20251231_171013_vmjfieomxhnfjba57sd6jjws2ogvowjgxhhfglsikqvvrnrajb.html"
+    },
+    {
+      "url": "http://securo45z554mw7rgrt7wcgv5eenj2xmxyrsdj3fcjsvindu63s4bsid.onion/",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "",
+      "content_size": 456,
+      "timestamp": "2025-12-31T17:10:25.0190817+03:00",
+      "duration": 1465340600,
+      "output_file": "20251231_171026_securo45z554mw7rgrt7wcgv5eenj2xmxyrsdj3fcjsvindu63.html"
+    },
+    {
+      "url": "http://frenchpoolhdakynrvuhndrdlh5lxqp5prvh457mv26ebcdnbgqyhgyd.onion/viewforum.php?id=1",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "Accès interdit – French Pool",
+      "content_size": 821,
+      "timestamp": "2025-12-31T17:10:34.181183+03:00",
+      "duration": 4589712600,
+      "output_file": "20251231_171038_frenchpoolhdakynrvuhndrdlh5lxqp5prvh457mv26ebcdnbg.html"
+    },
+    {
+      "url": "http://germania7zs27fu3gi76wlr5rd64cc2yjexyzvrbm4jufk7pibrpizad.onion/",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "Germania - german .onion forum",
+      "content_size": 1483,
+      "timestamp": "2025-12-31T17:10:44.803791+03:00",
+      "duration": 3058952300,
+      "output_file": "20251231_171047_germania7zs27fu3gi76wlr5rd64cc2yjexyzvrbm4jufk7pib.html"
+    },
+    {
+      "url": "http://suprbaydvdcaynfo4dgdzgxb4zuso7rftlil5yg5kqjefnw4wq4ulcad.onion/index.php",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "SuprBay: The PirateBay Forum",
+      "content_size": 42897,
+      "timestamp": "2025-12-31T17:10:50.3415231+03:00",
+      "duration": 2924251000,
+      "output_file": "20251231_171053_suprbaydvdcaynfo4dgdzgxb4zuso7rftlil5yg5kqjefnw4wq.html"
+    },
+    {
+      "url": "http://bullseu2t3fafx4sbtduvi7gaxlrlhxkypm2t6bsroafywqrytnixsid.onion/",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "TheBulls - Insider Trading Forum",
+      "content_size": 27705,
+      "timestamp": "2025-12-31T17:11:06.2107218+03:00",
+      "duration": 1251557400,
+      "output_file": "20251231_171107_bullseu2t3fafx4sbtduvi7gaxlrlhxkypm2t6bsroafywqryt.html"
+    },
+    {
+      "url": "http://oniongunutp6jfdhkgvsaucuunp4b7kqmbeeo5nxbxtnfxptlaxotmid.onion/",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "Onion Gun Forum",
+      "content_size": 38399,
+      "timestamp": "2025-12-31T17:11:18.9363219+03:00",
+      "duration": 13336402400,
+      "output_file": "20251231_171132_oniongunutp6jfdhkgvsaucuunp4b7kqmbeeo5nxbxtnfxptla.html"
+    },
+    {
+      "url": "http://s3ooe6efpyzdygpdnxkhqtkgzd7gzrhxhnbia463cylfrpwuvutm7yid.onion/index.php",
+      "status": "SUCCESS",
+      "status_code": 200,
+      "title": "FORMULA",
+      "content_size": 65678,
+      "timestamp": "2025-12-31T17:11:43.0731808+03:00",
+      "duration": 73092023100,
+      "output_file": "20251231_171256_s3ooe6efpyzdygpdnxkhqtkgzd7gzrhxhnbia463cylfrpwuvu.html"
+    }
+  ]
+}

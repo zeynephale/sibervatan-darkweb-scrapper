@@ -1,0 +1,74 @@
+=== TOR SCRAPER RAPORU ===
+Tarih: 2025-12-31 21:48:58
+Toplam: 25
+
+1. https://check.torproject.org/api/ip -> SUCCESS
+
+2. http://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion -> SUCCESS
+
+3. http://darknet3kskqpp2rbciqalzpi2j7me4indv55dzipair2zepo2l2kxid.onion/ -> SUCCESS
+   Baslik: ⭐ DarkNetArmy - Forums ⭐
+
+4. http://cebulka7uxchnbpvmqapg5pfos4ngaxglsktzvha7a5rigndghvadeyd.onion/? -> SUCCESS
+   Baslik: Cebulka - Polish .onion forum
+
+5. http://w4ljqtyjnxinknz4hszn4bsof7zhfy5z2h4srfss4vvkoikiwz36o3id.onion/ -> SUCCESS
+   Baslik: Shadow Forum
+
+6. http://bbzzzsvqcrqtki6umym6itiixfhni37ybtt7mkbjyxn2pgllzxf2qgyd.onion/ -> SUCCESS
+   Baslik: Breaking Bad Forum — DDoS Protection
+
+7. http://dydaofm5uefuulnzb63uh6coodgbxlgndk4eosoopbekebttkdxshlyd.onion/index.php -> SUCCESS
+   Baslik: Altenen
+
+8. https://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/ -> ERROR
+   Hata: Get "https://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/": tls: failed to verify certificate: x509: certificate signed by unknown authority
+
+9. http://santat7kpllt6iyvqbr7q4amdv6dzrh6paatvyrzl7ry3zm72zigf4ad.onion/ -> SUCCESS
+   Baslik: Access Queue
+
+10. http://ransomocmou6mnbquqz44ewosbkjk3o5qjsl3orawojexfook2j7esad.onion/news -> SUCCESS
+
+11. http://rnsm777cdsjrsdlbs4v5qoeppu3px6sb2igmh53jzrx7ipcrbjz5b2ad.onion/ -> SUCCESS
+   Baslik: RansomEXX v2
+
+12. http://f3mryj3e2uw2zrv3zv6up6maqosgzn27frz7xodvpl7pkestoyigtkad.onion/#/ -> SUCCESS
+
+13. http://vw5vzi62xqhihghvonatid7imut2rkgiudl3xomj4jftlmanuwh4r2qd.onion/threadlist.php?PHPSESSID=86l4sk4a107gptb2kv2lmdarq4 -> SUCCESS
+   Baslik: $$ The Green Machine $$ - Error
+
+14. http://commudazrdyhbullltfdy222krfjhoqzizks5ejmocpft3ijtxq5khqd.onion/ -> ERROR
+   Hata: Get "http://commudazrdyhbullltfdy222krfjhoqzizks5ejmocpft3ijtxq5khqd.onion/": socks connect tcp 127.0.0.1:9150->commudazrdyhbullltfdy222krfjhoqzizks5ejmocpft3ijtxq5khqd.onion:80: unknown error unknown code: 240
+
+15. http://urey23jtg6z7xx3tiybmc4sgcim7dawiz2abl6crpup2lfobf7yb5wyd.onion/ -> SUCCESS
+   Baslik: Index of
+
+16. http://vsdp5gqwrunytxw4f6dbxznux66aaewlwyenw3rantba4lwyzbckgfid.onion/ -> SUCCESS
+   Baslik: CAPTCHA
+
+17. http://dcarryhaih5oldidg3tbqwnde4lxljytnpvberrwgj2vlvunopd46dad.onion/ -> SUCCESS
+   Baslik: DATACARRY
+
+18. http://vmjfieomxhnfjba57sd6jjws2ogvowjgxhhfglsikqvvrnrajbmpxqqd.onion/ -> SUCCESS
+   Baslik: Handala Hack Team &#8211; Free Palestine
+
+19. http://securo45z554mw7rgrt7wcgv5eenj2xmxyrsdj3fcjsvindu63s4bsid.onion/ -> SUCCESS
+
+20. http://frenchpoolhdakynrvuhndrdlh5lxqp5prvh457mv26ebcdnbgqyhgyd.onion/viewforum.php?id=1 -> SUCCESS
+   Baslik: Accès interdit – French Pool
+
+21. http://germania7zs27fu3gi76wlr5rd64cc2yjexyzvrbm4jufk7pibrpizad.onion/ -> SUCCESS
+   Baslik: Germania - german .onion forum
+
+22. http://suprbaydvdcaynfo4dgdzgxb4zuso7rftlil5yg5kqjefnw4wq4ulcad.onion/index.php -> SUCCESS
+   Baslik: SuprBay: The PirateBay Forum
+
+23. http://bullseu2t3fafx4sbtduvi7gaxlrlhxkypm2t6bsroafywqrytnixsid.onion/ -> SUCCESS
+   Baslik: TheBulls - Insider Trading Forum
+
+24. http://oniongunutp6jfdhkgvsaucuunp4b7kqmbeeo5nxbxtnfxptlaxotmid.onion/ -> SUCCESS
+   Baslik: Onion Gun Forum
+
+25. http://s3ooe6efpyzdygpdnxkhqtkgzd7gzrhxhnbia463cylfrpwuvutm7yid.onion/index.php -> SUCCESS
+   Baslik: FORMULA
+

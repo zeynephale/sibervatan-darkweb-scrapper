@@ -1,0 +1,54 @@
+
+targets:
+
+  - url: "https://check.torproject.org/api/ip"
+    description: "Tor IP doğrulama servisi"
+
+  - url: "http://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion"
+    description: "DuckDuckGo arama motoru (Onion)"
+
+  - url: "http://darknet3kskqpp2rbciqalzpi2j7me4indv55dzipair2zepo2l2kxid.onion/"
+
+  - url: "http://cebulka7uxchnbpvmqapg5pfos4ngaxglsktzvha7a5rigndghvadeyd.onion/?"
+   
+  - url: "http://w4ljqtyjnxinknz4hszn4bsof7zhfy5z2h4srfss4vvkoikiwz36o3id.onion/"
+
+  - url: "http://bbzzzsvqcrqtki6umym6itiixfhni37ybtt7mkbjyxn2pgllzxf2qgyd.onion/"
+
+  - url: "http://dydaofm5uefuulnzb63uh6coodgbxlgndk4eosoopbekebttkdxshlyd.onion/index.php"
+
+  - url: "https://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/"
+
+  - url: "http://santat7kpllt6iyvqbr7q4amdv6dzrh6paatvyrzl7ry3zm72zigf4ad.onion/"
+
+  - url: "http://ransomocmou6mnbquqz44ewosbkjk3o5qjsl3orawojexfook2j7esad.onion/news"
+
+  - url: "http://rnsm777cdsjrsdlbs4v5qoeppu3px6sb2igmh53jzrx7ipcrbjz5b2ad.onion/"
+
+  - url: "http://f3mryj3e2uw2zrv3zv6up6maqosgzn27frz7xodvpl7pkestoyigtkad.onion/#/"
+
+  - url: "http://vw5vzi62xqhihghvonatid7imut2rkgiudl3xomj4jftlmanuwh4r2qd.onion/threadlist.php?PHPSESSID=86l4sk4a107gptb2kv2lmdarq4"
+
+  - url: "http://commudazrdyhbullltfdy222krfjhoqzizks5ejmocpft3ijtxq5khqd.onion/"
+
+  - url: "http://urey23jtg6z7xx3tiybmc4sgcim7dawiz2abl6crpup2lfobf7yb5wyd.onion/"
+
+  - url: "http://vsdp5gqwrunytxw4f6dbxznux66aaewlwyenw3rantba4lwyzbckgfid.onion/"
+
+  - url: "http://dcarryhaih5oldidg3tbqwnde4lxljytnpvberrwgj2vlvunopd46dad.onion/"
+
+  - url: "http://vmjfieomxhnfjba57sd6jjws2ogvowjgxhhfglsikqvvrnrajbmpxqqd.onion/"
+
+  - url: "http://securo45z554mw7rgrt7wcgv5eenj2xmxyrsdj3fcjsvindu63s4bsid.onion/"
+
+  - url: "http://frenchpoolhdakynrvuhndrdlh5lxqp5prvh457mv26ebcdnbgqyhgyd.onion/viewforum.php?id=1"
+
+  - url: "http://germania7zs27fu3gi76wlr5rd64cc2yjexyzvrbm4jufk7pibrpizad.onion/"
+
+  - url: "http://suprbaydvdcaynfo4dgdzgxb4zuso7rftlil5yg5kqjefnw4wq4ulcad.onion/index.php"
+
+  - url: "http://bullseu2t3fafx4sbtduvi7gaxlrlhxkypm2t6bsroafywqrytnixsid.onion/"
+
+  - url: "http://oniongunutp6jfdhkgvsaucuunp4b7kqmbeeo5nxbxtnfxptlaxotmid.onion/"
+
+  - url: "http://s3ooe6efpyzdygpdnxkhqtkgzd7gzrhxhnbia463cylfrpwuvutm7yid.onion/index.php"

@@ -1,0 +1,229 @@
+[
+  {
+    "url": "https://check.torproject.org/api/ip",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "",
+    "size": 35,
+    "time": "2025-12-31T21:44:07.5496616+03:00",
+    "duration": 534007900
+  },
+  {
+    "url": "http://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "",
+    "size": 72442,
+    "time": "2025-12-31T21:44:13.0042303+03:00",
+    "duration": 2443580700
+  },
+  {
+    "url": "http://darknet3kskqpp2rbciqalzpi2j7me4indv55dzipair2zepo2l2kxid.onion/",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "⭐ DarkNetArmy - Forums ⭐",
+    "size": 363146,
+    "time": "2025-12-31T21:44:23.0388588+03:00",
+    "duration": 2584614700
+  },
+  {
+    "url": "http://cebulka7uxchnbpvmqapg5pfos4ngaxglsktzvha7a5rigndghvadeyd.onion/?",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "Cebulka - Polish .onion forum",
+    "size": 1486,
+    "time": "2025-12-31T21:44:41.9782615+03:00",
+    "duration": 10749864100
+  },
+  {
+    "url": "http://w4ljqtyjnxinknz4hszn4bsof7zhfy5z2h4srfss4vvkoikiwz36o3id.onion/",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "Shadow Forum",
+    "size": 49797,
+    "time": "2025-12-31T21:44:54.9771216+03:00",
+    "duration": 2452689900
+  },
+  {
+    "url": "http://bbzzzsvqcrqtki6umym6itiixfhni37ybtt7mkbjyxn2pgllzxf2qgyd.onion/",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "Breaking Bad Forum — DDoS Protection",
+    "size": 2324,
+    "time": "2025-12-31T21:45:08.6403006+03:00",
+    "duration": 1539456100
+  },
+  {
+    "url": "http://dydaofm5uefuulnzb63uh6coodgbxlgndk4eosoopbekebttkdxshlyd.onion/index.php",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "Altenen",
+    "size": 2399,
+    "time": "2025-12-31T21:45:16.8530611+03:00",
+    "duration": 3317664400
+  },
+  {
+    "url": "https://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/",
+    "status": "ERROR",
+    "status_code": 0,
+    "title": "",
+    "size": 0,
+    "error": "Get \"https://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/\": tls: failed to verify certificate: x509: certificate signed by unknown authority",
+    "time": "2025-12-31T21:45:29.010996+03:00",
+    "duration": 939636600
+  },
+  {
+    "url": "http://santat7kpllt6iyvqbr7q4amdv6dzrh6paatvyrzl7ry3zm72zigf4ad.onion/",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "Access Queue",
+    "size": 4517,
+    "time": "2025-12-31T21:45:30.4516023+03:00",
+    "duration": 3101079900
+  },
+  {
+    "url": "http://ransomocmou6mnbquqz44ewosbkjk3o5qjsl3orawojexfook2j7esad.onion/news",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "",
+    "size": 18982,
+    "time": "2025-12-31T21:45:40.3662911+03:00",
+    "duration": 2152884200
+  },
+  {
+    "url": "http://rnsm777cdsjrsdlbs4v5qoeppu3px6sb2igmh53jzrx7ipcrbjz5b2ad.onion/",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "RansomEXX v2",
+    "size": 14822,
+    "time": "2025-12-31T21:46:35.8499062+03:00",
+    "duration": 1648925600
+  },
+  {
+    "url": "http://f3mryj3e2uw2zrv3zv6up6maqosgzn27frz7xodvpl7pkestoyigtkad.onion/#/",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "",
+    "size": 1205,
+    "time": "2025-12-31T21:46:43.8231603+03:00",
+    "duration": 1187986100
+  },
+  {
+    "url": "http://vw5vzi62xqhihghvonatid7imut2rkgiudl3xomj4jftlmanuwh4r2qd.onion/threadlist.php?PHPSESSID=86l4sk4a107gptb2kv2lmdarq4",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "$$ The Green Machine $$ - Error",
+    "size": 421,
+    "time": "2025-12-31T21:46:52.5221933+03:00",
+    "duration": 2141022700
+  },
+  {
+    "url": "http://commudazrdyhbullltfdy222krfjhoqzizks5ejmocpft3ijtxq5khqd.onion/",
+    "status": "ERROR",
+    "status_code": 0,
+    "title": "",
+    "size": 0,
+    "error": "Get \"http://commudazrdyhbullltfdy222krfjhoqzizks5ejmocpft3ijtxq5khqd.onion/\": socks connect tcp 127.0.0.1:9150-\u003ecommudazrdyhbullltfdy222krfjhoqzizks5ejmocpft3ijtxq5khqd.onion:80: unknown error unknown code: 240",
+    "time": "2025-12-31T21:47:01.8763119+03:00",
+    "duration": 8963639300
+  },
+  {
+    "url": "http://urey23jtg6z7xx3tiybmc4sgcim7dawiz2abl6crpup2lfobf7yb5wyd.onion/",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "Index of",
+    "size": 1837,
+    "time": "2025-12-31T21:47:11.3403819+03:00",
+    "duration": 1848297900
+  },
+  {
+    "url": "http://vsdp5gqwrunytxw4f6dbxznux66aaewlwyenw3rantba4lwyzbckgfid.onion/",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "CAPTCHA",
+    "size": 1541,
+    "time": "2025-12-31T21:47:21.7874646+03:00",
+    "duration": 2448411500
+  },
+  {
+    "url": "http://dcarryhaih5oldidg3tbqwnde4lxljytnpvberrwgj2vlvunopd46dad.onion/",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "DATACARRY",
+    "size": 2810,
+    "time": "2025-12-31T21:47:30.3291406+03:00",
+    "duration": 1459726200
+  },
+  {
+    "url": "http://vmjfieomxhnfjba57sd6jjws2ogvowjgxhhfglsikqvvrnrajbmpxqqd.onion/",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "Handala Hack Team \u0026#8211; Free Palestine",
+    "size": 89454,
+    "time": "2025-12-31T21:47:42.2144958+03:00",
+    "duration": 2067274900
+  },
+  {
+    "url": "http://securo45z554mw7rgrt7wcgv5eenj2xmxyrsdj3fcjsvindu63s4bsid.onion/",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "",
+    "size": 456,
+    "time": "2025-12-31T21:47:54.7468298+03:00",
+    "duration": 1449861100
+  },
+  {
+    "url": "http://frenchpoolhdakynrvuhndrdlh5lxqp5prvh457mv26ebcdnbgqyhgyd.onion/viewforum.php?id=1",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "Accès interdit – French Pool",
+    "size": 821,
+    "time": "2025-12-31T21:48:03.4286939+03:00",
+    "duration": 1473384400
+  },
+  {
+    "url": "http://germania7zs27fu3gi76wlr5rd64cc2yjexyzvrbm4jufk7pibrpizad.onion/",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "Germania - german .onion forum",
+    "size": 1483,
+    "time": "2025-12-31T21:48:10.7472118+03:00",
+    "duration": 3323471000
+  },
+  {
+    "url": "http://suprbaydvdcaynfo4dgdzgxb4zuso7rftlil5yg5kqjefnw4wq4ulcad.onion/index.php",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "SuprBay: The PirateBay Forum",
+    "size": 42849,
+    "time": "2025-12-31T21:48:16.2481175+03:00",
+    "duration": 1103803800
+  },
+  {
+    "url": "http://bullseu2t3fafx4sbtduvi7gaxlrlhxkypm2t6bsroafywqrytnixsid.onion/",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "TheBulls - Insider Trading Forum",
+    "size": 27694,
+    "time": "2025-12-31T21:48:24.7036683+03:00",
+    "duration": 1074420800
+  },
+  {
+    "url": "http://oniongunutp6jfdhkgvsaucuunp4b7kqmbeeo5nxbxtnfxptlaxotmid.onion/",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "Onion Gun Forum",
+    "size": 38143,
+    "time": "2025-12-31T21:48:34.7175103+03:00",
+    "duration": 5443697100
+  },
+  {
+    "url": "http://s3ooe6efpyzdygpdnxkhqtkgzd7gzrhxhnbia463cylfrpwuvutm7yid.onion/index.php",
+    "status": "SUCCESS",
+    "status_code": 200,
+    "title": "FORMULA",
+    "size": 65678,
+    "time": "2025-12-31T21:48:48.450326+03:00",
+    "duration": 1420272100
+  }
+]

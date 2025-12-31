@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Index of</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/fancyindex_theme/assets/css/font-awesome.min.css">
+    <link rel="stylesheet" href="/fancyindex_theme/assets/css/style.css">
+    <script>
+        window.onload = function() {
+            var currentIndex = document.getElementsByTagName("h1")[0].textContent;
+            var links = document.getElementsByTagName("tbody")[0].getElementsByTagName("a");
+            var parentDirectory = links[0];
+            
+            // set the page title
+            document.title = 'Index of ' + currentIndex;
+            
+            // change the parent directory icon
+            if (parentDirectory.text == 'Parent directory/') {
+                parentDirectory.classList.add("parent");
+            }
+        }
+    </script>
+</head>
+<body>
+    <h1>
+/</h1>
+<table id="list"><thead><tr><th style="width:55%"><a href="?C=N&amp;O=A">File Name</a>&nbsp;<a href="?C=N&amp;O=D">&nbsp;&darr;&nbsp;</a></th><th style="width:20%"><a href="?C=S&amp;O=A">File Size</a>&nbsp;<a href="?C=S&amp;O=D">&nbsp;&darr;&nbsp;</a></th><th style="width:25%"><a href="?C=M&amp;O=A">Date</a>&nbsp;<a href="?C=M&amp;O=D">&nbsp;&darr;&nbsp;</a></th></tr></thead>
+<tbody><tr><td class="link"><a href="databases_backup/" title="databases_backup">databases_backup/</a></td><td class="size">-</td><td class="date">2024-Aug-16 16:21</td></tr>
+<tr><td class="link"><a href="docs/" title="docs">docs/</a></td><td class="size">-</td><td class="date">2024-Aug-16 16:31</td></tr>
+<tr><td class="link"><a href="sources/" title="sources">sources/</a></td><td class="size">-</td><td class="date">2024-Aug-16 11:44</td></tr>
+</tbody></table></body></html>

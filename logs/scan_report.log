@@ -1,0 +1,178 @@
+=== TOR SCRAPER SCAN REPORT ===
+Tarih: 2025-12-31 17:13:59
+Toplam Hedef: 25
+================================
+
+1. [✓] https://check.torproject.org/api/ip
+   Status: SUCCESS (HTTP 200)
+   Size: 34 bytes
+   Duration: 1.74s
+   Output: 20251231_170607_check_torproject_org.html
+
+2. [✓] http://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion
+   Status: SUCCESS (HTTP 200)
+   Size: 71896 bytes
+   Duration: 2.607s
+   Output: 20251231_170616_duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twags.html
+
+3. [✓] http://darknet3kskqpp2rbciqalzpi2j7me4indv55dzipair2zepo2l2kxid.onion/
+   Status: SUCCESS (HTTP 200)
+   Title: ⭐ DarkNetArmy - Forums ⭐
+   Size: 373401 bytes
+   Duration: 2.259s
+   Output: 20251231_170632_darknet3kskqpp2rbciqalzpi2j7me4indv55dzipair2zepo2.html
+
+4. [✓] http://cebulka7uxchnbpvmqapg5pfos4ngaxglsktzvha7a5rigndghvadeyd.onion/?
+   Status: SUCCESS (HTTP 200)
+   Title: Cebulka - Polish .onion forum
+   Size: 1486 bytes
+   Duration: 4.391s
+   Output: 20251231_170719_cebulka7uxchnbpvmqapg5pfos4ngaxglsktzvha7a5rigndgh.html
+
+5. [✓] http://w4ljqtyjnxinknz4hszn4bsof7zhfy5z2h4srfss4vvkoikiwz36o3id.onion/
+   Status: SUCCESS (HTTP 200)
+   Title: Shadow Forum
+   Size: 50270 bytes
+   Duration: 3.524s
+   Output: 20251231_170732_w4ljqtyjnxinknz4hszn4bsof7zhfy5z2h4srfss4vvkoikiwz.html
+
+6. [✓] http://bbzzzsvqcrqtki6umym6itiixfhni37ybtt7mkbjyxn2pgllzxf2qgyd.onion/
+   Status: SUCCESS (HTTP 200)
+   Title: Breaking Bad Forum — DDoS Protection
+   Size: 2324 bytes
+   Duration: 2.663s
+   Output: 20251231_170748_bbzzzsvqcrqtki6umym6itiixfhni37ybtt7mkbjyxn2pgllzx.html
+
+7. [✓] http://dydaofm5uefuulnzb63uh6coodgbxlgndk4eosoopbekebttkdxshlyd.onion/index.php
+   Status: SUCCESS (HTTP 200)
+   Title: Altenen
+   Size: 2399 bytes
+   Duration: 5.478s
+   Output: 20251231_170801_dydaofm5uefuulnzb63uh6coodgbxlgndk4eosoopbekebttkd.html
+
+8. [!] https://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/
+   Status: ERROR
+   Error: Get "https://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/": tls: failed to verify certificate: x509: certificate signed by unknown authority
+   Duration: 4.172s
+
+9. [✓] http://santat7kpllt6iyvqbr7q4amdv6dzrh6paatvyrzl7ry3zm72zigf4ad.onion/
+   Status: SUCCESS (HTTP 200)
+   Title: Access Queue
+   Size: 4517 bytes
+   Duration: 2.84s
+   Output: 20251231_170820_santat7kpllt6iyvqbr7q4amdv6dzrh6paatvyrzl7ry3zm72z.html
+
+10. [✓] http://ransomocmou6mnbquqz44ewosbkjk3o5qjsl3orawojexfook2j7esad.onion/news
+   Status: SUCCESS (HTTP 200)
+   Size: 18982 bytes
+   Duration: 2.265s
+   Output: 20251231_170830_ransomocmou6mnbquqz44ewosbkjk3o5qjsl3orawojexfook2.html
+
+11. [✓] http://rnsm777cdsjrsdlbs4v5qoeppu3px6sb2igmh53jzrx7ipcrbjz5b2ad.onion/
+   Status: SUCCESS (HTTP 200)
+   Title: RansomEXX v2
+   Size: 14822 bytes
+   Duration: 1.874s
+   Output: 20251231_170839_rnsm777cdsjrsdlbs4v5qoeppu3px6sb2igmh53jzrx7ipcrbj.html
+
+12. [✓] http://f3mryj3e2uw2zrv3zv6up6maqosgzn27frz7xodvpl7pkestoyigtkad.onion/#/
+   Status: SUCCESS (HTTP 200)
+   Size: 1205 bytes
+   Duration: 3.171s
+   Output: 20251231_170849_f3mryj3e2uw2zrv3zv6up6maqosgzn27frz7xodvpl7pkestoy.html
+
+13. [✓] http://vw5vzi62xqhihghvonatid7imut2rkgiudl3xomj4jftlmanuwh4r2qd.onion/threadlist.php?PHPSESSID=86l4sk4a107gptb2kv2lmdarq4
+   Status: SUCCESS (HTTP 200)
+   Title: $$ The Green Machine $$ - Error
+   Size: 421 bytes
+   Duration: 2.801s
+   Output: 20251231_170908_vw5vzi62xqhihghvonatid7imut2rkgiudl3xomj4jftlmanuw.html
+
+14. [!] http://commudazrdyhbullltfdy222krfjhoqzizks5ejmocpft3ijtxq5khqd.onion/
+   Status: ERROR
+   Error: Get "http://commudazrdyhbullltfdy222krfjhoqzizks5ejmocpft3ijtxq5khqd.onion/": socks connect tcp 127.0.0.1:9150->commudazrdyhbullltfdy222krfjhoqzizks5ejmocpft3ijtxq5khqd.onion:80: unknown error unknown code: 242
+   Duration: 12.237s
+
+15. [✓] http://urey23jtg6z7xx3tiybmc4sgcim7dawiz2abl6crpup2lfobf7yb5wyd.onion/
+   Status: SUCCESS (HTTP 200)
+   Title: Index of
+   Size: 1837 bytes
+   Duration: 2.221s
+   Output: 20251231_170932_urey23jtg6z7xx3tiybmc4sgcim7dawiz2abl6crpup2lfobf7.html
+
+16. [✓] http://vsdp5gqwrunytxw4f6dbxznux66aaewlwyenw3rantba4lwyzbckgfid.onion/
+   Status: SUCCESS (HTTP 200)
+   Title: CAPTCHA
+   Size: 1541 bytes
+   Duration: 3.681s
+   Output: 20251231_170944_vsdp5gqwrunytxw4f6dbxznux66aaewlwyenw3rantba4lwyzb.html
+
+17. [✓] http://dcarryhaih5oldidg3tbqwnde4lxljytnpvberrwgj2vlvunopd46dad.onion/
+   Status: SUCCESS (HTTP 200)
+   Title: DATACARRY
+   Size: 2810 bytes
+   Duration: 2.005s
+   Output: 20251231_170951_dcarryhaih5oldidg3tbqwnde4lxljytnpvberrwgj2vlvunop.html
+
+18. [✓] http://vmjfieomxhnfjba57sd6jjws2ogvowjgxhhfglsikqvvrnrajbmpxqqd.onion/
+   Status: SUCCESS (HTTP 200)
+   Title: Handala Hack Team &#8211; Free Palestine
+   Size: 89454 bytes
+   Duration: 2.807s
+   Output: 20251231_171013_vmjfieomxhnfjba57sd6jjws2ogvowjgxhhfglsikqvvrnrajb.html
+
+19. [✓] http://securo45z554mw7rgrt7wcgv5eenj2xmxyrsdj3fcjsvindu63s4bsid.onion/
+   Status: SUCCESS (HTTP 200)
+   Size: 456 bytes
+   Duration: 1.465s
+   Output: 20251231_171026_securo45z554mw7rgrt7wcgv5eenj2xmxyrsdj3fcjsvindu63.html
+
+20. [✓] http://frenchpoolhdakynrvuhndrdlh5lxqp5prvh457mv26ebcdnbgqyhgyd.onion/viewforum.php?id=1
+   Status: SUCCESS (HTTP 200)
+   Title: Accès interdit – French Pool
+   Size: 821 bytes
+   Duration: 4.59s
+   Output: 20251231_171038_frenchpoolhdakynrvuhndrdlh5lxqp5prvh457mv26ebcdnbg.html
+
+21. [✓] http://germania7zs27fu3gi76wlr5rd64cc2yjexyzvrbm4jufk7pibrpizad.onion/
+   Status: SUCCESS (HTTP 200)
+   Title: Germania - german .onion forum
+   Size: 1483 bytes
+   Duration: 3.059s
+   Output: 20251231_171047_germania7zs27fu3gi76wlr5rd64cc2yjexyzvrbm4jufk7pib.html
+
+22. [✓] http://suprbaydvdcaynfo4dgdzgxb4zuso7rftlil5yg5kqjefnw4wq4ulcad.onion/index.php
+   Status: SUCCESS (HTTP 200)
+   Title: SuprBay: The PirateBay Forum
+   Size: 42897 bytes
+   Duration: 2.924s
+   Output: 20251231_171053_suprbaydvdcaynfo4dgdzgxb4zuso7rftlil5yg5kqjefnw4wq.html
+
+23. [✓] http://bullseu2t3fafx4sbtduvi7gaxlrlhxkypm2t6bsroafywqrytnixsid.onion/
+   Status: SUCCESS (HTTP 200)
+   Title: TheBulls - Insider Trading Forum
+   Size: 27705 bytes
+   Duration: 1.252s
+   Output: 20251231_171107_bullseu2t3fafx4sbtduvi7gaxlrlhxkypm2t6bsroafywqryt.html
+
+24. [✓] http://oniongunutp6jfdhkgvsaucuunp4b7kqmbeeo5nxbxtnfxptlaxotmid.onion/
+   Status: SUCCESS (HTTP 200)
+   Title: Onion Gun Forum
+   Size: 38399 bytes
+   Duration: 13.336s
+   Output: 20251231_171132_oniongunutp6jfdhkgvsaucuunp4b7kqmbeeo5nxbxtnfxptla.html
+
+25. [✓] http://s3ooe6efpyzdygpdnxkhqtkgzd7gzrhxhnbia463cylfrpwuvutm7yid.onion/index.php
+   Status: SUCCESS (HTTP 200)
+   Title: FORMULA
+   Size: 65678 bytes
+   Duration: 1m13.092s
+   Output: 20251231_171256_s3ooe6efpyzdygpdnxkhqtkgzd7gzrhxhnbia463cylfrpwuvu.html
+
+================================
+ÖZET:
+  Başarılı: 23
+  Timeout:  0
+  Offline:  0
+  Hata:     2
+================================
